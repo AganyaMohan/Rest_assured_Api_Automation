@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-08-11T20:35:30 BST" name="Default suite" finished-at="2025-08-11T20:35:34 BST" duration-ms="4161">
+    <groups>
+    </groups>
+    <test started-at="2025-08-11T20:35:30 BST" name="Default test" finished-at="2025-08-11T20:35:34 BST" duration-ms="4161">
+      <class name="Addlibrary">
+        <test-method signature="book(java.lang.String,java.lang.String)[pri:0, instance:Addlibrary@57250572]" started-at="2025-08-11T20:35:30 BST" name="book" data-provider="Booksdata" finished-at="2025-08-11T20:35:34 BST" duration-ms="3252" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[teste2]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4252525]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- book -->
+        <test-method signature="book(java.lang.String,java.lang.String)[pri:0, instance:Addlibrary@57250572]" started-at="2025-08-11T20:35:34 BST" name="book" data-provider="Booksdata" finished-at="2025-08-11T20:35:34 BST" duration-ms="410" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[teste3]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[46474647]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- book -->
+        <test-method signature="book(java.lang.String,java.lang.String)[pri:0, instance:Addlibrary@57250572]" started-at="2025-08-11T20:35:34 BST" name="book" data-provider="Booksdata" finished-at="2025-08-11T20:35:34 BST" duration-ms="416" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[teste4]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[4536553]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- book -->
+      </class> <!-- Addlibrary -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
