@@ -1,0 +1,29 @@
+
+package files;
+
+import io.restassured.path.json.JsonPath;
+import files.payload;
+
+public class ComplexJsonresponsevalidation  {
+
+	public static void main(String[] args) 
+	{
+		// TODO Auto-generated method stub4		
+		
+		JsonPath NJ = new JsonPath(payload.Course());
+		
+		int count = NJ.getInt("course.size");
+		System.out.print(count);
+		
+
+	}
+
+}
+{
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+	}
+
+}

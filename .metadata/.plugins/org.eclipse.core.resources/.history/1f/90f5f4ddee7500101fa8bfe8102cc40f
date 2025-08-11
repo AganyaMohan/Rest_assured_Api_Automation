@@ -1,0 +1,18 @@
+
+
+
+import io.restassured.path.json.JsonPath;
+
+public class Sum {
+	
+	@Test
+	
+	public void sumofcourse()
+	{
+		JsonPath NJ= new JsonPath(payload.Course());
+		int count = NJ.getInt("courses.size()");
+		System.out.println(count);
+	}
+
+}
+ 

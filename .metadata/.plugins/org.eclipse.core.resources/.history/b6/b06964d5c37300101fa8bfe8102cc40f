@@ -1,0 +1,28 @@
+import static io.restassured.RestAssured.given;
+import static org.hamcrest.Matchers.equalTo;
+
+import files.payload;
+import io.restassured.path.json.JsonPath;
+
+
+public class ComplexJson {
+	
+	public static void main(String[] args) {
+		
+		JsonPath NJ= new JsonPath(payload.Course());
+		int count = NJ.getInt("courses.size()");
+		System.out.println(count);
+		int Purchaseamount = NJ.getInt("dashboard.purchaseAmount");
+		System.out.println(Purchaseamount);
+		
+				
+		
+	}
+		
+	}
+
+
+
+
+		
+
